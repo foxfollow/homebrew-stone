@@ -1,6 +1,6 @@
 cask "stone-clipboarder-tool" do
-  version "1.11.1"
-  sha256 "16f8756eae3c287b6c271824d010b739a2afecc5fb84994cdf227081afafe7e2"
+  version "1.11.2"
+  sha256 "e76abb01f4c2588992cb32db3bf069e6b045fdd19e413bfc9c5e4fb48e3aad57"
   
   url "https://github.com/foxfollow/Stone-Clipboarder-Tool/releases/download/v#{version}/StoneClipboarderTool.zip"
   name "Stone Clipboarder Tool"
