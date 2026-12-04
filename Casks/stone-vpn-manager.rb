@@ -1,6 +1,6 @@
 cask "stone-vpn-manager" do
-  version "1.0.0"
-  sha256 "7d1d28302e8ec8e71ed99969cdb450fee3b59c8cf247164393349fbe6bac806f"
+  version "1.1.0"
+  sha256 "7e5edc2dd54a7473b135a1e0432f3c51e9de2c4953a22b84db3aa51af82e803c"
 
   url "https://github.com/foxfollow/stone-vpn-managment/releases/download/v#{version}/StoneVPNManager.zip"
   name "StoneVPN Manager"
